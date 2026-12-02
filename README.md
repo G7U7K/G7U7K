@@ -46,4 +46,4 @@ The implementation lives in private repositories, but the challenges are the one
 
 **More than one discipline, one common thread:** I enjoy solving difficult problems and building software that makes a difference.
 
-[Task Force Merlin](https://taskforcemerlin.com) · [My public repositories](https://github.com/webdeweloper?tab=repositories&type=public)
+[Task Force Merlin](https://taskforcemerlin.com) · [My public repositories](https://github.com/G7U7K?tab=repositories&type=public)
